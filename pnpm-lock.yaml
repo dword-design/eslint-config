@@ -42,8 +42,8 @@ importers:
         specifier: ^2.11.0
         version: 2.12.2(eslint@10.16.0(jiti@2.7.0))
       eslint-plugin-prefer-arrow-functions:
-        specifier: ^3.10.1
-        version: 3.10.2(eslint@10.16.0(jiti@2.7.0))(typescript@5.9.3)
+        specifier: ^4.0.0
+        version: 4.0.0(eslint@10.16.0(jiti@2.7.0))(typescript@5.9.3)
       eslint-plugin-prettier:
         specifier: ^5.5.6
         version: 5.5.7(eslint-config-prettier@10.1.9(eslint@10.16.0(jiti@2.7.0)))(eslint@10.16.0(jiti@2.7.0))(prettier@3.10.1)
@@ -2158,6 +2158,12 @@ packages:
   eslint-plugin-prefer-arrow-functions@3.10.2:
     resolution: {integrity: sha512-vy4neIgDcqHNTEohqUXQH6WD7S4rJBDm9I1hoHYCc7ytMMCZ0+MgYcre+ZRP13W/1nYdL/ZtbrGKjhoz/UvhMg==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24.0.0}
+    peerDependencies:
+      eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
+
+  eslint-plugin-prefer-arrow-functions@4.0.0:
+    resolution: {integrity: sha512-f81UQRE6PWNtpDUL+du/Q6XjSh1lrS9MhjngGPX46pEPUIzdXLdBrTxV7r/I2Q9bAf6kj8tzl98SpqpHCBsZ9g==}
+    engines: {node: '>=24.0.0'}
     peerDependencies:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
 
@@ -6898,6 +6904,16 @@ snapshots:
       globals: 17.14.0
 
   eslint-plugin-prefer-arrow-functions@3.10.2(eslint@10.16.0(jiti@2.7.0))(typescript@5.9.3):
+    dependencies:
+      '@typescript-eslint/types': 8.74.0
+      '@typescript-eslint/utils': 8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@5.9.3)
+      eslint: 10.16.0(jiti@2.7.0)
+    transitivePeerDependencies:
+      - '@typescript/native'
+      - supports-color
+      - typescript
+
+  eslint-plugin-prefer-arrow-functions@4.0.0(eslint@10.16.0(jiti@2.7.0))(typescript@5.9.3):
     dependencies:
       '@typescript-eslint/types': 8.74.0
       '@typescript-eslint/utils': 8.74.0(eslint@10.16.0(jiti@2.7.0))(typescript@5.9.3)
